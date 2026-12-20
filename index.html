@@ -791,10 +791,11 @@
 
           <!-- Contact Form Column -->
           <div class="contact-form-card glass-panel reveal">
-            <form id="contact-form" action="https://formsubmit.co/dhanbharkaran@gmail.com" method="POST" novalidate>
-              <!-- FormSubmit Configuration -->
-              <input type="hidden" name="_template" value="table">
-              <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+            <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+              <!-- Web3Forms Configuration -->
+              <input type="hidden" name="access_key" value="43b42e44-a046-4870-a29e-f67257928123">
+              <input type="hidden" name="from_name" value="Portfolio Contact Form">
+              <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off">
               <div class="form-row">
                 <div class="form-group">
                   <label for="name">Your Name <span class="required">*</span></label>

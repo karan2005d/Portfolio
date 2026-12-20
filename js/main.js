@@ -246,7 +246,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // -------------------------------------------------------------------------
-  // 10. Contact Form Validation & Real Email Submission (FormSubmit)
+  // 10. Contact Form Validation & Real Email Submission (Web3Forms)
   // -------------------------------------------------------------------------
   if (contactForm) {
     const nameInput = document.getElementById('name');
@@ -254,7 +254,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const subjectInput = document.getElementById('subject');
     const messageInput = document.getElementById('message');
     const submitBtn = document.getElementById('submit-btn');
-    const formEndpoint = 'https://formsubmit.co/ajax/dhanbharkaran@gmail.com';
+    const formEndpoint = 'https://api.web3forms.com/submit';
+    const web3FormsKey = '43b42e44-a046-4870-a29e-f67257928123';
 
     // Validation helper
     const validateEmail = (email) => {
@@ -303,12 +304,12 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      const honeyInput = contactForm.querySelector('input[name="_honey"]');
-      if (honeyInput && honeyInput.value.trim() !== '') {
+      const botCheckInput = contactForm.querySelector('input[name="botcheck"]');
+      if (botCheckInput && botCheckInput.checked) {
         return;
       }
 
-      // Send email via FormSubmit AJAX endpoint
+      // Send email via Web3Forms API
       const originalBtnHtml = submitBtn.innerHTML;
       submitBtn.disabled = true;
       submitBtn.innerHTML = `
@@ -326,12 +327,13 @@ document.addEventListener('DOMContentLoaded', () => {
             'Accept': 'application/json'
           },
           body: JSON.stringify({
+            access_key: web3FormsKey,
+            from_name: 'Portfolio Contact Form',
+            subject: `Portfolio Contact: ${subjectValue}`,
             name: nameInput.value.trim(),
             email: emailInput.value.trim(),
-            subject: subjectValue,
             message: messageInput.value.trim(),
-            _subject: `Portfolio Contact: ${subjectValue}`,
-            _template: 'table'
+            botcheck: false
           })
         });
 
