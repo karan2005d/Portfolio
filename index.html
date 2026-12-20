@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karan Sanjay Dhanbhar | Python & Backend Developer</title>
+  <meta name="description" content="Portfolio of Karan Sanjay Dhanbhar - Python Developer, Backend Engineer, and Data Analytics enthusiast building scalable web applications and intelligent solutions.">
+  <meta name="keywords" content="Karan Dhanbhar, Python Developer, Backend Developer, Flask, Django, SQL, Data Analytics, Software Engineer, Akola">
+  
+  <!-- Favicon icon using SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons for polished social & UI icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Ambient background lighting effects -->
+  <div class="glow-sphere glow-sphere-1" aria-hidden="true"></div>
+  <div class="glow-sphere glow-sphere-2" aria-hidden="true"></div>
+  <div class="glow-sphere glow-sphere-3" aria-hidden="true"></div>
+
+  <!-- Header / Navigation -->
+  <header class="header" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-name">Karan</span> <span class="logo-accent">Dhanbhar</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+          <li class="nav-item"><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-cta-mobile">
+          <a href="#contact" class="btn btn-primary btn-sm">Get in Touch</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta-desktop">
+          <span>Get in Touch</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="mobile-toggle" id="menu-toggle" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars" id="toggle-icon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <div class="badge-status">
+            <span class="status-dot"></span>
+            <span>Open for Junior Developer & Internship Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Karan Dhanbhar</span> <br>
+            Python & Backend Developer.
+          </h1>
+
+          <p class="hero-description">
+            Computer Science undergraduate (Class of 2027) passionate about engineering 
+            <strong class="text-white">robust Python backends (Flask, Django)</strong>, 
+            <strong class="text-white">RESTful APIs</strong>, and 
+            <strong class="text-white">actionable Data Analytics</strong> solutions.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-laptop-code"></i>
+              <span>View Projects</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <i class="fa-regular fa-paper-plane"></i>
+              <span>Contact Me</span>
+            </a>
+            <a href="mailto:dhanbahrkaran@gmail.com" class="btn btn-ghost" id="download-cv" title="Request CV">
+              <i class="fa-solid fa-file-arrow-down"></i>
+              <span>Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <span class="socials-label">Connect:</span>
+            <a href="https://github.com/karan2005d" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub Profile">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/karan-dhanbhar-1086652b7" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:dhanbahrkaran@gmail.com" class="social-link" aria-label="Send Email">
+              <i class="fa-regular fa-envelope"></i>
+            </a>
+            <a href="tel:+917218252325" class="social-link" aria-label="Call Mobile">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <!-- User Profile & Photo Showcase -->
+          <div class="hero-avatar-card glass-panel">
+            <div class="avatar-img-wrap">
+              <img src="images/profile.jpg" alt="Karan Sanjay Dhanbhar" class="hero-avatar-img">
+            </div>
+            <div class="avatar-card-meta">
+              <div class="avatar-card-title">
+                <h3>Karan Sanjay Dhanbhar</h3>
+                <p>Python Developer &amp; Data Analyst</p>
+              </div>
+              <div class="code-stats-footer">
+                <div class="stat-badge">
+                  <span class="stat-num">5+</span>
+                  <span class="stat-text">Projects</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-badge">
+                  <span class="stat-num">2+</span>
+                  <span class="stat-text">Internships</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-badge">
+                  <span class="stat-num">2027</span>
+                  <span class="stat-text">Graduation</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag"><i class="fa-regular fa-user"></i> About Me</span>
+          <h2 class="section-title">Backend Architecture & Data-Driven Logic</h2>
+          <p class="section-subtitle">Combining solid Python foundations, structured database design, and analytical problem-solving.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-panel reveal">
+            <div class="about-icon">
+              <i class="fa-brands fa-python"></i>
+            </div>
+            <h3>Python & Web Frameworks</h3>
+            <p>
+              Strong hands-on experience building multi-role web architectures using Flask and Django with clean MVC/MVT patterns, ORM, and secure routing.
+            </p>
+          </div>
+
+          <div class="about-card glass-panel reveal">
+            <div class="about-icon">
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <h3>Database & ORM Design</h3>
+            <p>
+              Designing relational schemas in MySQL and SQLite with SQLAlchemy models, relational constraints, and efficient query optimization.
+            </p>
+          </div>
+
+          <div class="about-card glass-panel reveal">
+            <div class="about-icon">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h3>Data Analytics & Insights</h3>
+            <p>
+              Performing Exploratory Data Analysis (EDA), automated data reporting, KPI dashboards using Power BI, Advanced Excel, and Python data libraries.
+            </p>
+          </div>
+
+          <div class="about-card glass-panel reveal">
+            <div class="about-icon">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <h3>AI, ML & Modern Tooling</h3>
+            <p>
+              Trained in Geodata ML (ISRO/IIRS), AI Agents, Prompt Engineering, and RPA automation, eager to integrate modern intelligence into backend systems.
+            </p>
+          </div>
+        </div>
+
+        <!-- Personal Story & Education Highlights -->
+        <div class="about-story glass-panel reveal">
+          <div class="about-story-layout">
+            <div class="about-portrait-card">
+              <img src="images/profile.jpg" alt="Karan Sanjay Dhanbhar" class="about-portrait-img">
+              <div class="about-portrait-caption">
+                <strong>Karan Sanjay Dhanbhar</strong>
+                <span>B.E. Computer Science (2027)</span>
+              </div>
+            </div>
+            <div class="story-content">
+              <h3>Background &amp; Aspirations</h3>
+              <p>
+                I am a Computer Science and Engineering undergraduate at <strong>Dr. Rajendra Gode Institute of Technology & Research (DRGIT&R), Amravati</strong> (Graduating 2027). My technical focus is centered on backend software development, API design, and data analytics.
+              </p>
+              <p>
+                From conceptualizing multi-tier role-based systems like <em>EV Smart Charge</em> and <em>Door-to-Door Car Washing Service</em>, to analyzing media trends in Netflix datasets and detecting plant diseases with color analysis, I relish taking ideas from initial system diagrams to functional code.
+              </p>
+              <div class="key-facts-pills">
+                <span class="fact-pill"><i class="fa-solid fa-graduation-cap"></i> B.E. Computer Science (Expected 2027)</span>
+                <span class="fact-pill"><i class="fa-solid fa-location-dot"></i> Akola, Maharashtra, India</span>
+                <span class="fact-pill"><i class="fa-solid fa-building-columns"></i> SGBAU / DRGIT&R Amravati</span>
+                <span class="fact-pill"><i class="fa-solid fa-award"></i> HSC: 70% | SSC: 80%</span>
+                <span class="fact-pill"><i class="fa-solid fa-satellite"></i> IIRS / ISRO Certified</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag"><i class="fa-solid fa-bolt"></i> Tech Stack</span>
+          <h2 class="section-title">Technical Skills & Competencies</h2>
+          <p class="section-subtitle">Core programming languages, backend frameworks, data analytics tools, and APIs.</p>
+        </div>
+
+        <div class="skills-categories-grid">
+          <!-- Backend & Web Frameworks -->
+          <div class="skill-category-card glass-panel reveal">
+            <div class="cat-header">
+              <div class="cat-icon"><i class="fa-brands fa-python"></i></div>
+              <h3>Backend & Web Development</h3>
+            </div>
+            <p class="cat-desc">Server-side logic, routing, role-based access control, and MVC/MVT architectures.</p>
+            <div class="skill-tags">
+              <span class="skill-tag"><i class="fa-brands fa-python"></i> Python (Flask)</span>
+              <span class="skill-tag"><i class="fa-solid fa-layer-group"></i> Python (Django)</span>
+              <span class="skill-tag"><i class="fa-solid fa-network-wired"></i> RESTful APIs</span>
+              <span class="skill-tag"><i class="fa-solid fa-cubes"></i> SQLAlchemy ORM</span>
+              <span class="skill-tag"><i class="fa-brands fa-html5"></i> HTML5</span>
+              <span class="skill-tag"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+              <span class="skill-tag"><i class="fa-brands fa-js"></i> JavaScript</span>
+              <span class="skill-tag"><i class="fa-brands fa-bootstrap"></i> Bootstrap 5</span>
+            </div>
+          </div>
+
+          <!-- Programming Languages -->
+          <div class="skill-category-card glass-panel reveal">
+            <div class="cat-header">
+              <div class="cat-icon"><i class="fa-solid fa-code"></i></div>
+              <h3>Programming Languages</h3>
+            </div>
+            <p class="cat-desc">Strong object-oriented fundamentals, data structures, and procedural coding.</p>
+            <div class="skill-tags">
+              <span class="skill-tag"><i class="fa-brands fa-python"></i> Python (Core & Advanced)</span>
+              <span class="skill-tag"><i class="fa-solid fa-database"></i> SQL (Structured Query Lang)</span>
+              <span class="skill-tag"><i class="fa-brands fa-java"></i> Core Java</span>
+              <span class="skill-tag"><i class="fa-solid fa-terminal"></i> C Programming</span>
+              <span class="skill-tag"><i class="fa-solid fa-code"></i> C++ (OOP)</span>
+            </div>
+          </div>
+
+          <!-- Databases & Developer Tools -->
+          <div class="skill-category-card glass-panel reveal">
+            <div class="cat-header">
+              <div class="cat-icon"><i class="fa-solid fa-database"></i></div>
+              <h3>Databases & Development Tools</h3>
+            </div>
+            <p class="cat-desc">Data storage, version management, and professional IDE environments.</p>
+            <div class="skill-tags">
+              <span class="skill-tag"><i class="fa-solid fa-database"></i> MySQL</span>
+              <span class="skill-tag"><i class="fa-solid fa-table"></i> SQLite</span>
+              <span class="skill-tag"><i class="fa-brands fa-git-alt"></i> Git</span>
+              <span class="skill-tag"><i class="fa-brands fa-github"></i> GitHub</span>
+              <span class="skill-tag"><i class="fa-solid fa-laptop-code"></i> PyCharm IDE</span>
+              <span class="skill-tag"><i class="fa-solid fa-file-code"></i> VS Code</span>
+            </div>
+          </div>
+
+          <!-- Analytics, APIs & AI -->
+          <div class="skill-category-card glass-panel reveal">
+            <div class="cat-header">
+              <div class="cat-icon"><i class="fa-solid fa-chart-pie"></i></div>
+              <h3>Analytics, APIs & AI/ML</h3>
+            </div>
+            <p class="cat-desc">Data visualization, third-party integrations, and machine learning techniques.</p>
+            <div class="skill-tags">
+              <span class="skill-tag"><i class="fa-solid fa-chart-simple"></i> Power BI</span>
+              <span class="skill-tag"><i class="fa-solid fa-file-excel"></i> Advanced Excel</span>
+              <span class="skill-tag"><i class="fa-solid fa-magnifying-glass-chart"></i> Exploratory Data Analysis (EDA)</span>
+              <span class="skill-tag"><i class="fa-solid fa-map-location-dot"></i> Google Maps API</span>
+              <span class="skill-tag"><i class="fa-solid fa-qrcode"></i> QR Code Technology</span>
+              <span class="skill-tag"><i class="fa-solid fa-brain"></i> Machine Learning</span>
+              <span class="skill-tag"><i class="fa-solid fa-robot"></i> AI Agents & Prompt Eng.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag"><i class="fa-solid fa-folder-open"></i> Portfolio</span>
+          <h2 class="section-title">Key Projects & System Implementations</h2>
+          <p class="section-subtitle">Real-world applications engineered with Python, Flask, Django, SQL, and Data Analytics.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="project-filters reveal">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="fullstack">Web & Backend</button>
+          <button class="filter-btn" data-filter="analytics">Data Analytics & ML</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: EV Smart Charge -->
+          <article class="project-card glass-panel reveal" data-category="fullstack">
+            <div class="project-banner gradient-mockup-1">
+              <div class="mockup-screen">
+                <div class="mockup-header">
+                  <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                </div>
+                <div class="mockup-content">
+                  <div class="mockup-bar"></div>
+                  <div class="mockup-row">
+                    <div class="mockup-box"><i class="fa-solid fa-charging-station" style="color: #38bdf8; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; height: 100%;"></i></div>
+                    <div class="mockup-box"><i class="fa-solid fa-map-location-dot" style="color: #818cf8; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; height: 100%;"></i></div>
+                    <div class="mockup-box"><i class="fa-solid fa-qrcode" style="color: #34d399; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; height: 100%;"></i></div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-featured-badge"><i class="fa-solid fa-star"></i> Featured</span>
+            </div>
+            <div class="project-details">
+              <div class="project-top-meta">
+                <span class="project-cat">EV Mobility Platform</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title">EV Smart Charge – Intelligent Charging & Battery Delivery</h3>
+              <p class="project-desc">
+                An end-to-end EV mobility ecosystem featuring live EV charging station discovery, slot reservation, and emergency on-road battery delivery. Implemented multi-tier Role-Based Access Control (Customer, Worker, Manager, Admin) using Flask &amp; SQLAlchemy with Google Maps API and QR Code validation.
+              </p>
+              <div class="project-tech-list">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>MySQL</span>
+                <span>SQLAlchemy</span>
+                <span>Google Maps API</span>
+                <span>QR Code Tech</span>
+                <span>Bootstrap</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/karan2005d" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <i class="fa-brands fa-github"></i> GitHub Code
+                </a>
+                <a href="#contact" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-circle-info"></i> Project Details
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Door to Door Washing Service -->
+          <article class="project-card glass-panel reveal" data-category="fullstack">
+            <div class="project-banner gradient-mockup-2">
+              <div class="mockup-screen">
+                <div class="mockup-header">
+                  <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                </div>
+                <div class="mockup-content">
+                  <div class="mockup-bar" style="width: 80%;"></div>
+                  <div class="mockup-row">
+                    <div class="mockup-box"><i class="fa-solid fa-car" style="color: #c084fc; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; height: 100%;"></i></div>
+                    <div class="mockup-box"><i class="fa-solid fa-calendar-check" style="color: #38bdf8; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; height: 100%;"></i></div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-featured-badge"><i class="fa-solid fa-award"></i> JK Innovative Internship</span>
+            </div>
+            <div class="project-details">
+              <div class="project-top-meta">
+                <span class="project-cat">Automated Booking &amp; Dispatch</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title">Door to Door Washing Service Center System</h3>
+              <p class="project-desc">
+                A multi-application Django web platform for on-demand doorstep eco-friendly vehicle washing. Features 3 integrated modules: <strong>User App</strong> (7 pages for auth, package selection, and booking history), <strong>Service Boy App</strong> (live job allocation roster), and <strong>Manager Dashboard</strong> with Django Admin for fleet dispatch.
+              </p>
+              <div class="project-tech-list">
+                <span>Python Django</span>
+                <span>PyCharm</span>
+                <span>HTML5 / CSS3</span>
+                <span>JavaScript</span>
+                <span>SQLite / MySQL</span>
+                <span>MVT Architecture</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/karan2005d" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <i class="fa-brands fa-github"></i> GitHub Code
+                </a>
+                <a href="#contact" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-file-lines"></i> Case Report
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Bus Pass Management System -->
+          <article class="project-card glass-panel reveal" data-category="fullstack">
+            <div class="project-banner gradient-mockup-3">
+              <div class="terminal-mockup">
+                <div class="terminal-line"><span class="t-prompt">$</span> python manage.py runserver</div>
+                <div class="terminal-line t-success"><i class="fa-solid fa-check"></i> Bus Pass System Online (CAD X Institute)</div>
+                <div class="terminal-line t-info">⚡ Pass Verification &amp; Route DB Loaded</div>
+                <div class="terminal-line t-muted">Active routes: 45 | Passes generated: 1,200+</div>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="project-top-meta">
+                <span class="project-cat">Public Transit &amp; Management</span>
+                <span class="project-date">2025</span>
+              </div>
+              <h3 class="project-title">Bus Pass Management System</h3>
+              <p class="project-desc">
+                Developed as a 3rd-year mini project at CAD X Institute. Digitizes physical transit bus passes for students and regular commuters. Streamlines pass renewals, online verification, route/fare calculations, and eliminates long counter queue times.
+              </p>
+              <div class="project-tech-list">
+                <span>Python</span>
+                <span>SQL / MySQL</span>
+                <span>HTML5 / CSS3</span>
+                <span>JavaScript</span>
+                <span>CAD X Institute</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/karan2005d" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <i class="fa-brands fa-github"></i> Code Repository
+                </a>
+                <a href="#contact" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-bus"></i> Project Info
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Live Netflix Data Analysis -->
+          <article class="project-card glass-panel reveal" data-category="analytics">
+            <div class="project-banner gradient-mockup-2">
+              <div class="mockup-screen">
+                <div class="mockup-header">
+                  <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                </div>
+                <div class="mockup-content">
+                  <div class="mockup-chart">
+                    <span class="chart-col col-1"></span>
+                    <span class="chart-col col-2"></span>
+                    <span class="chart-col col-3"></span>
+                    <span class="chart-col col-4"></span>
+                    <span class="chart-col col-5"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="project-top-meta">
+                <span class="project-cat">Exploratory Data Analysis</span>
+                <span class="project-date">2026</span>
+              </div>
+              <h3 class="project-title">Netflix Live Data &amp; Content Catalog Analysis</h3>
+              <p class="project-desc">
+                Comprehensive data analytics project examining international Netflix movie/TV show catalog trends. Cleaned and structured raw streaming dataset to discover genre distributions, ratings distribution, release year trends, and country-wise content production volumes using Python and Power BI.
+              </p>
+              <div class="project-tech-list">
+                <span>Python</span>
+                <span>Power BI</span>
+                <span>EDA</span>
+                <span>Pandas / NumPy</span>
+                <span>Advanced Excel</span>
+                <span>Data Viz</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/karan2005d" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <i class="fa-brands fa-github"></i> Analysis Code
+                </a>
+                <a href="#contact" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-chart-pie"></i> View Report
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: Plant Disease Detection by Color Analysis -->
+          <article class="project-card glass-panel reveal" data-category="analytics">
+            <div class="project-banner gradient-mockup-4">
+              <div class="mockup-screen">
+                <div class="mockup-header">
+                  <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                </div>
+                <div class="mockup-content kanban-mock">
+                  <div class="kanban-col"><div class="kanban-card" style="background: rgba(52, 211, 153, 0.4);"><i class="fa-solid fa-leaf" style="font-size: 0.75rem; color: #86efac; padding: 4px;"></i></div><div class="kanban-card"></div></div>
+                  <div class="kanban-col"><div class="kanban-card active"><i class="fa-solid fa-eye-dropper" style="font-size: 0.75rem; color: #fed7aa; padding: 4px;"></i></div></div>
+                  <div class="kanban-col"><div class="kanban-card"><i class="fa-solid fa-virus" style="font-size: 0.75rem; color: #fca5a5; padding: 4px;"></i></div></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="project-top-meta">
+                <span class="project-cat">Machine Learning &amp; Computer Vision</span>
+                <span class="project-date">2025</span>
+              </div>
+              <h3 class="project-title">Plant Disease Detection by Leaf Color Analysis</h3>
+              <p class="project-desc">
+                Applied machine learning and color segmentation algorithms to analyze leaf pigmentation and detect disease patterns in crops. Extracts HSV/RGB color histograms and lesion boundaries to classify plant health conditions, assisting in proactive agricultural protection.
+              </p>
+              <div class="project-tech-list">
+                <span>Python</span>
+                <span>Machine Learning</span>
+                <span>Computer Vision</span>
+                <span>Color Segmentation</span>
+                <span>NumPy</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/karan2005d" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <i class="fa-brands fa-github"></i> Repository
+                </a>
+                <a href="#contact" class="btn btn-sm btn-primary">
+                  <i class="fa-solid fa-microscope"></i> Methodology
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag"><i class="fa-solid fa-briefcase"></i> Experience</span>
+          <h2 class="section-title">Internships &amp; Practical Training</h2>
+          <p class="section-subtitle">Real-world software engineering and data analytics industry experience.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Item 1: Triple One Solutions -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-panel">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="role-title">Data Analytics Intern &amp; Trainee</h3>
+                  <span class="company-name"><i class="fa-solid fa-building"></i> Triple One Solutions</span>
+                </div>
+                <span class="time-period">Mar 2026 — May 2026</span>
+              </div>
+              <p class="timeline-summary">
+                Executed end-to-end data analytics lifecycles, automated reporting workflows, and data evaluation models.
+              </p>
+              <ul class="timeline-bullets">
+                <li>Performed Exploratory Data Analysis (EDA) on structured business datasets and built automated summary reports.</li>
+                <li>Utilized SQL queries, analytical functions, and data modeling tools to assess data consistency and generate business metrics.</li>
+                <li>Created dynamic dashboards in Power BI and Advanced Excel to communicate performance metrics to team leads.</li>
+              </ul>
+              <div class="timeline-skills">
+                <span>SQL</span>
+                <span>Power BI</span>
+                <span>Advanced Excel</span>
+                <span>EDA</span>
+                <span>Python</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: JK Innovative Private Limited -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-panel">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="role-title">Software Development Intern</h3>
+                  <span class="company-name"><i class="fa-solid fa-building"></i> JK Innovative Private Limited</span>
+                </div>
+                <span class="time-period">2026</span>
+              </div>
+              <p class="timeline-summary">
+                Architected and deployed the Door-to-Door Car Washing Service web application under the mentorship of Neha Madam.
+              </p>
+              <ul class="timeline-bullets">
+                <li>Developed modular architecture spanning 3 applications: Customer booking portal (7 views), Service Boy job allocation board (2 views), and Manager administrative oversight (2 views).</li>
+                <li>Configured Django backend routing, dynamic forms, session authentication, and database schemas in PyCharm IDE.</li>
+                <li>Overcame layout alignment bugs, database connectivity hurdles, and navigation link routing errors to deliver an eco-friendly service portal.</li>
+              </ul>
+              <div class="timeline-skills">
+                <span>Python Django</span>
+                <span>PyCharm</span>
+                <span>HTML5 / CSS3</span>
+                <span>Database Connectivity</span>
+                <span>Session Auth</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3: iBase Electrosoft LLP -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-panel">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="role-title">Trainee Developer Intern</h3>
+                  <span class="company-name"><i class="fa-solid fa-building"></i> iBase Electrosoft LLP</span>
+                </div>
+                <span class="time-period">Mar 2025</span>
+              </div>
+              <p class="timeline-summary">
+                Intensive software engineering training focusing on core Python, OOP patterns, and industry clean coding standards.
+              </p>
+              <ul class="timeline-bullets">
+                <li>Underwent extensive Python programming training concentrating on Object-Oriented Design (inheritance, encapsulation, polymorphism).</li>
+                <li>Applied clean coding conventions, error handling, modular code structures, and debugging techniques.</li>
+              </ul>
+              <div class="timeline-skills">
+                <span>Python OOP</span>
+                <span>Clean Code</span>
+                <span>Debugging</span>
+                <span>Problem Solving</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Training Section -->
+    <section class="certifications section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag"><i class="fa-solid fa-certificate"></i> Credentials</span>
+          <h2 class="section-title">Certifications &amp; Workshops</h2>
+          <p class="section-subtitle">Specialized training programs in geospatial analytics, machine learning, and AI.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-panel reveal">
+            <div class="about-icon">
+              <i class="fa-solid fa-satellite"></i>
+            </div>
+            <h3>Geodata Processing with Python &amp; ML</h3>
+            <p><strong>IIRS / ISRO (Indian Space Research Organisation)</strong> • Feb 2025</p>
+            <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.5rem;">
+              Comprehensive training on satellite imagery, spatial data parsing, and machine learning workflows for geographic analytics.
+            </p>
+          </div>
+
+          <div class="about-card glass-panel reveal">
+            <div class="about-icon">
+              <i class="fa-solid fa-robot"></i>
+            </div>
+            <h3>AI Agents &amp; Prompt Engineering</h3>
+            <p><strong>BVICAM, New Delhi</strong> • 2025</p>
+            <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.5rem;">
+              Focused on autonomous agentic systems, prompt optimization, context management, and LLM application integration.
+            </p>
+          </div>
+
+          <div class="about-card glass-panel reveal">
+            <div class="about-icon">
+              <i class="fa-solid fa-gears"></i>
+            </div>
+            <h3>AI-Powered RPA (Robotic Process Automation)</h3>
+            <p><strong>BVICAM, New Delhi</strong> • 2025</p>
+            <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.5rem;">
+              Hands-on workflow automation, enterprise bot architecture, and combining AI logic with repetitive task pipelines.
+            </p>
+          </div>
+
+          <div class="about-card glass-panel reveal">
+            <div class="about-icon">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <h3>Robotics Workshop</h3>
+            <p><strong>IIT Bombay (DRGIT&amp;R)</strong> • 2025</p>
+            <p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.5rem;">
+              Hardware-software interfacing, embedded control fundamentals, and autonomous robotics logic.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag"><i class="fa-solid fa-paper-plane"></i> Get In Touch</span>
+          <h2 class="section-title">Let's Connect &amp; Collaborate</h2>
+          <p class="section-subtitle">Interested in hiring me as a Junior Software Developer or collaborating on Python/Data projects? Reach out!</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Column -->
+          <div class="contact-info-card glass-panel reveal">
+            <h3>Direct Contact Details</h3>
+            <p>
+              Feel free to call, drop an email, or message me on LinkedIn or GitHub. I am actively seeking software development and backend engineering roles.
+            </p>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i class="fa-regular fa-envelope"></i>
+                </div>
+                <div class="contact-item-content">
+                  <span class="label">Email Address</span>
+                  <div class="email-copy-wrap">
+                    <a href="mailto:dhanbahrkaran@gmail.com" class="value" id="email-address">dhanbahrkaran@gmail.com</a>
+                    <button class="btn-copy" id="copy-email-btn" title="Copy email address" aria-label="Copy email address">
+                      <i class="fa-regular fa-copy"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="contact-item-content">
+                  <span class="label">Phone / WhatsApp</span>
+                  <a href="tel:+917218252325" class="value">+91 7218252325</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="contact-item-content">
+                  <span class="label">Location</span>
+                  <span class="value">Akola, Maharashtra, India (Open to Relocate / Remote)</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i class="fa-brands fa-github"></i>
+                </div>
+                <div class="contact-item-content">
+                  <span class="label">GitHub Profile</span>
+                  <a href="https://github.com/karan2005d" target="_blank" rel="noopener noreferrer" class="value">github.com/karan2005d</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i class="fa-brands fa-linkedin"></i>
+                </div>
+                <div class="contact-item-content">
+                  <span class="label">LinkedIn Profile</span>
+                  <a href="https://linkedin.com/in/karan-dhanbhar-1086652b7" target="_blank" rel="noopener noreferrer" class="value">linkedin.com/in/karan-dhanbhar-1086652b7</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-box">
+              <span class="social-box-title">Network &amp; Profiles:</span>
+              <div class="social-icons">
+                <a href="https://github.com/karan2005d" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com/in/karan-dhanbhar-1086652b7" target="_blank" rel="noopener noreferrer" class="social-circle" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="mailto:dhanbahrkaran@gmail.com" class="social-circle" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+                <a href="tel:+917218252325" class="social-circle" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="contact-form-card glass-panel reveal">
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your Name <span class="required">*</span></label>
+                  <div class="input-wrapper">
+                    <i class="fa-regular fa-user input-icon"></i>
+                    <input type="text" id="name" name="name" placeholder="John Doe" required autocomplete="name">
+                  </div>
+                  <span class="error-msg" id="name-error">Please enter your name.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Your Email <span class="required">*</span></label>
+                  <div class="input-wrapper">
+                    <i class="fa-regular fa-envelope input-icon"></i>
+                    <input type="email" id="email" name="email" placeholder="john@company.com" required autocomplete="email">
+                  </div>
+                  <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <i class="fa-solid fa-tag input-icon"></i>
+                  <input type="text" id="subject" name="subject" placeholder="Job Opportunity / Project Collaboration" required>
+                </div>
+                <span class="error-msg" id="subject-error">Please provide a subject.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <textarea id="message" name="message" rows="5" placeholder="Hi Karan, we'd like to discuss an opportunity with you..." required></textarea>
+                </div>
+                <span class="error-msg" id="message-error">Please enter your message (at least 10 characters).</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                <span>Send Message to Karan</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+
+            <!-- Success State Message -->
+            <div class="form-success-box" id="form-success" style="display: none;">
+              <div class="success-icon">
+                <i class="fa-solid fa-circle-check"></i>
+              </div>
+              <h4>Message Sent to Karan!</h4>
+              <p>Thank you for reaching out. I'll get back to you via your email address as soon as possible.</p>
+              <button class="btn btn-secondary btn-sm" id="reset-form-btn">Send Another Message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <a href="#home" class="logo">
+          <span class="logo-name">Karan</span> <span class="logo-accent">Dhanbhar</span>
+        </a>
+        <p class="footer-tagline">
+          Karan Sanjay Dhanbhar • Python &amp; Backend Developer • Computer Science Undergraduate
+        </p>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Karan Sanjay Dhanbhar. All rights reserved.</p>
+        <p class="footer-made-with">Designed with modern responsive HTML5, CSS3 &amp; JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Notification Toast Container -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <i class="toast-icon fa-solid fa-check"></i>
+    <span class="toast-message" id="toast-text">Email copied to clipboard!</span>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
