@@ -240,8 +240,8 @@ document.addEventListener('DOMContentLoaded', () => {
   if (downloadCvBtn) {
     downloadCvBtn.addEventListener('click', (e) => {
       e.preventDefault();
-      showToast('Resume requested! Email sent to dhanbahrkaran@gmail.com');
-      window.location.href = 'mailto:dhanbahrkaran@gmail.com?subject=Resume%20Request%20-%20Karan%20Dhanbhar';
+      showToast('Resume requested! Email sent to dhanbharkaran@gmail.com');
+      window.location.href = 'mailto:dhanbharkaran@gmail.com?subject=Resume%20Request%20-%20Karan%20Dhanbhar';
     });
   }
 
