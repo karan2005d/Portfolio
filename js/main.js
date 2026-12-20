@@ -240,13 +240,13 @@ document.addEventListener('DOMContentLoaded', () => {
   if (downloadCvBtn) {
     downloadCvBtn.addEventListener('click', (e) => {
       e.preventDefault();
-      showToast('Resume requested! Email sent to dhanbharkaran@gmail.com');
+      showToast('Opening your email app to request resume...');
       window.location.href = 'mailto:dhanbharkaran@gmail.com?subject=Resume%20Request%20-%20Karan%20Dhanbhar';
     });
   }
 
   // -------------------------------------------------------------------------
-  // 10. Contact Form Validation & Submission Simulation
+  // 10. Contact Form Validation & Real Email Submission (FormSubmit)
   // -------------------------------------------------------------------------
   if (contactForm) {
     const nameInput = document.getElementById('name');
@@ -254,6 +254,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const subjectInput = document.getElementById('subject');
     const messageInput = document.getElementById('message');
     const submitBtn = document.getElementById('submit-btn');
+    const formEndpoint = 'https://formsubmit.co/ajax/dhanbharkaran@gmail.com';
 
     // Validation helper
     const validateEmail = (email) => {
@@ -289,7 +290,7 @@ document.addEventListener('DOMContentLoaded', () => {
       validateField(messageInput, messageInput.value.trim().length >= 10);
     });
 
-    contactForm.addEventListener('submit', (e) => {
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
 
       const isNameValid = validateField(nameInput, nameInput.value.trim().length > 1);
@@ -302,7 +303,12 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      // Simulate sending with loading state
+      const honeyInput = contactForm.querySelector('input[name="_honey"]');
+      if (honeyInput && honeyInput.value.trim() !== '') {
+        return;
+      }
+
+      // Send email via FormSubmit AJAX endpoint
       const originalBtnHtml = submitBtn.innerHTML;
       submitBtn.disabled = true;
       submitBtn.innerHTML = `
@@ -310,16 +316,49 @@ document.addEventListener('DOMContentLoaded', () => {
         <span>Sending Message...</span>
       `;
 
-      setTimeout(() => {
-        // Success state
-        submitBtn.disabled = false;
-        submitBtn.innerHTML = originalBtnHtml;
+      const subjectValue = subjectInput.value.trim();
+
+      try {
+        const response = await fetch(formEndpoint, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            name: nameInput.value.trim(),
+            email: emailInput.value.trim(),
+            subject: subjectValue,
+            message: messageInput.value.trim(),
+            _subject: `Portfolio Contact: ${subjectValue}`,
+            _template: 'table'
+          })
+        });
+
+        let data = {};
+        try {
+          data = await response.json();
+        } catch (_) {
+          data = {};
+        }
+
+        const isSuccess = response.ok && (data.success === true || data.success === 'true');
+        if (!isSuccess) {
+          throw new Error(data.message || 'Could not send message. Please try again.');
+        }
+
         contactForm.style.display = 'none';
         if (formSuccessBox) {
           formSuccessBox.style.display = 'block';
         }
         showToast('Message sent successfully!');
-      }, 1000);
+      } catch (err) {
+        const errMsg = err?.message || 'Network error. Please email dhanbharkaran@gmail.com directly.';
+        showToast(errMsg, 6000);
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnHtml;
+      }
     });
 
     // Reset Form button
