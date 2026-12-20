@@ -9,7 +9,7 @@ A personal portfolio website for **Karan Sanjay Dhanbhar** (Python Developer | B
 - **Role**: Python Developer | Backend Developer | Junior Software Engineer
 - **Education**: B.E. in Computer Science & Engineering (2023 - 2027) from Dr. Rajendra Gode Institute of Technology & Research (DRGIT&R), Amravati
 - **Location**: Akola, Maharashtra, India
-- **Contact**: `dhanbahrkaran@gmail.com` | `+91 7218252325`
+- **Contact**: `dhanbharkaran@gmail.com` | `+91 7218252325`
 - **Profiles**:
   - [LinkedIn](https://linkedin.com/in/karan-dhanbhar-1086652b7)
   - [GitHub](https://github.com/karan2005d)
